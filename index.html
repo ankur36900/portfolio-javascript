@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ankur Bohare | Home</title>
+    
+    <!-- Link to Google Fonts for modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Link to the global CSS stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+
+<body>
+
+    <!-- Header Section with Navigation Bar -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Website Logo / Name -->
+            <a href="index.html" id="logo-link">
+                <span id="logo-text">Ankur Bohare</span>
+            </a>
+
+            <!-- Navigation Menu -->
+            <nav class="navbar">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <button id="theme-toggle" class="theme-toggle-btn" type="button">Dark Mode</button>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="content-wrapper">
+
+        <!-- Hero Section -->
+        <section id="about" class="section-container">
+            <div class="about-grid">
+                <!-- Text Content Column -->
+                <div class="about-text-content">
+                    <span class="badge">Welcome to my portfolio</span>
+                    <h1 class="hero-title">Hi, I'm <span class="highlight">Ankur Bohare</span></h1>
+                    <p class="hero-subtitle">
+                        Hello! I am Ankur Bohare. I am interested in Web Development, 
+                        Machine Learning and Software Engineering.
+                    </p>
+                    <p class="hero-description">
+                        Currently I am learning different technologies and building projects.
+                    </p>
+                    <button id="hero-toggle" class="btn btn-secondary" type="button">Show Fun Fact</button>
+                    <div id="hero-hidden" class="hidden-section">
+                        <p style="font-size: 1.05rem; color: var(--text-muted); margin-top: 1rem; line-height: 1.8;">
+                            I love building interactive websites that respond to user actions, from theme toggles to
+                            form validation and animated UI states.
+                        </p>
+                    </div>
+                    <!-- Call to Action Buttons -->
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+                        <a href="about.html" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+
+                <!-- Profile Image Column -->
+                <div class="about-image-content">
+                    <div class="profile-image-wrapper">
+                        <!-- Profile Image -->
+                        <img src="images/profile.jpg" alt="Profile Picture" class="profile-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 Ankur Bohare. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="https://github.com" target="_blank">GitHub</a>
+                <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                <a href="https://twitter.com" target="_blank">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll back to top">↑</button>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

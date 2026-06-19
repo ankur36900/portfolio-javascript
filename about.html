@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ankur Bohare | About</title>
+    
+    <!-- Link to Google Fonts for modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Link to the global CSS stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+
+<body>
+
+    <!-- Header Section with Navigation Bar -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Website Logo / Name -->
+            <a href="index.html" id="logo-link">
+                <span id="logo-text">Ankur Bohare</span>
+            </a>
+
+            <!-- Navigation Menu -->
+            <nav class="navbar">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <button id="theme-toggle" class="theme-toggle-btn" type="button">Dark Mode</button>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="content-wrapper">
+
+        <!-- About Section -->
+        <section class="section-container">
+            <div class="section-header">
+                <span class="badge">About Me</span>
+                <h1 class="section-title">My Journey</h1>
+                <div class="section-underline"></div>
+            </div>
+
+            <div class="about-grid">
+                <!-- About Text Content -->
+                <div class="about-text-content">
+                    <h2 style="font-size: 2rem; margin-bottom: 1.5rem;">I'm Ankur Bohare</h2>
+                    
+                    <p style="font-size: 1.05rem; color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.8;">
+                        Hello! I am Ankur Bohare, a passionate developer and learner interested in Web Development, 
+                        Machine Learning, and Software Engineering. I believe in continuous learning and building 
+                        innovative solutions through code.
+                    </p>
+                    
+                    <p style="font-size: 1.05rem; color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.8;">
+                        Currently, I am learning different technologies and building projects to strengthen my 
+                        skills across multiple domains. I love exploring new frameworks, languages, and paradigms 
+                        that help me become a better engineer.
+                    </p>
+
+                    <p style="font-size: 1.05rem; color: var(--text-muted); margin-bottom: 2.5rem; line-height: 1.8;">
+                        Whether it's crafting responsive web interfaces, building machine learning models, or 
+                        developing software applications, I approach every project with creativity, precision, 
+                        and a commitment to clean code.
+                    </p>
+
+                    <button id="about-toggle" class="btn btn-secondary" type="button">Read More</button>
+                    <div id="about-hidden" class="hidden-section">
+                        <p style="font-size: 1.05rem; color: var(--text-muted); line-height: 1.8;">
+                            I enjoy solving problems with code, collaborating on team projects, and exploring new
+                            technologies. This portfolio demonstrates my ability to build responsive layouts, write
+                            accessible interfaces, and add JavaScript-driven interactions.
+                        </p>
+                    </div>
+
+                    <a href="contact.html" class="btn btn-primary">Let's Work Together</a>
+                </div>
+
+                <!-- Profile Image -->
+                <div class="about-image-content">
+                    <div class="profile-image-wrapper">
+                        <img src="images/profile.jpg" alt="Ankur Bohare" class="profile-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section-container">
+            <div class="section-header">
+                <span class="badge">Expertise</span>
+                <h2 class="section-title">My Skills</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <!-- Skills Grid Container -->
+            <div class="skills-grid">
+                <!-- Individual Skill Card: HTML -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <div class="icon-circle icon-html"></div>
+                    </div>
+                    <h3 class="skill-name">HTML</h3>
+                    <p class="skill-desc">Structuring modern, semantic, and accessible web content.</p>
+                </div>
+
+                <!-- Individual Skill Card: CSS -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <div class="icon-circle icon-css"></div>
+                    </div>
+                    <h3 class="skill-name">CSS</h3>
+                    <p class="skill-desc">Designing beautiful, responsive, and animated user interfaces.</p>
+                </div>
+
+                <!-- Individual Skill Card: Python -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <div class="icon-circle icon-python"></div>
+                    </div>
+                    <h3 class="skill-name">Python</h3>
+                    <p class="skill-desc">Writing clean, logical scripts and data analysis pipelines.</p>
+                </div>
+
+                <!-- Individual Skill Card: Java -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <div class="icon-circle icon-java"></div>
+                    </div>
+                    <h3 class="skill-name">Java</h3>
+                    <p class="skill-desc">Developing robust, object-oriented software applications.</p>
+                </div>
+
+                <!-- Individual Skill Card: Machine Learning -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <div class="icon-circle icon-ml"></div>
+                    </div>
+                    <h3 class="skill-name">Machine Learning</h3>
+                    <p class="skill-desc">Building predictive models and analyzing data patterns.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 Ankur Bohare. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="https://github.com" target="_blank">GitHub</a>
+                <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                <a href="https://twitter.com" target="_blank">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll back to top">↑</button>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
